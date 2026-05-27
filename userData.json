@@ -1,0 +1,12 @@
+{
+    "email" : "@gmail.com",
+    "lastName" : "Datta",
+    "userRole": "customer",
+    "occupation": "",
+    "gender": "",
+    "userMobile": "9933095722",
+    "userPassword": "Kolkata@1",
+    "confirmPassword": "Kolkata@1",
+    "required": true
+
+}
